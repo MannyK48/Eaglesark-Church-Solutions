@@ -1,0 +1,13 @@
+# Church data must never be committed
+EaglsarkChurchData/
+eaglsark-data.json
+*backup*.json
+backups/
+*.accdb
+
+# Build output
+dist/
+*.exe
+/eaglsark
+EaglsarkChurch-*
+.DS_Store
